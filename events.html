@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Calendar | Aberdare Technical College</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/calendar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar (same as index.html) -->
+    <!-- Header (same as index.html) -->
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Events Calendar</h1>
+            <p>Home / Events</p>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section class="calendar-section">
+        <div class="container">
+            <div class="calendar-header">
+                <h2>College Events & Activities</h2>
+                <div class="calendar-controls">
+                    <button id="prev-month"><i class="fas fa-chevron-left"></i></button>
+                    <h3 id="current-month">March 2023</h3>
+                    <button id="next-month"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            
+            <div class="calendar-view">
+                <!-- Month View -->
+                <div class="month-view active" id="month-view">
+                    <div class="calendar-grid">
+                        <div class="day-header">Sun</div>
+                        <div class="day-header">Mon</div>
+                        <div class="day-header">Tue</div>
+                        <div class="day-header">Wed</div>
+                        <div class="day-header">Thu</div>
+                        <div class="day-header">Fri</div>
+                        <div class="day-header">Sat</div>
+                        
+                        <!-- Calendar days will be populated by JavaScript -->
+                    </div>
+                </div>
+                
+                <!-- List View -->
+                <div class="list-view" id="list-view">
+                    <!-- Events list will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="view-toggle">
+                <button class="active" data-view="month"><i class="fas fa-calendar-alt"></i> Month</button>
+                <button data-view="list"><i class="fas fa-list"></i> List</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="upcoming-events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+            <p class="section-subtitle">Highlighted college events</p>
+            
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">15</span>
+                        <span class="month">MAR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Mid-Term Examinations</h3>
+                        <p class="event-time"><i class="far fa-clock"></i> 8:00 AM - 4:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Examination Halls</p>
+                        <p class="event-description">All students are required to check their examination schedules.</p>
+                        <a href="#" class="btn btn-outline">More Details</a>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">22</span>
+                        <span class="month">MAR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Annual Career Fair</h3>
+                        <p class="event-time"><i class="far fa-clock"></i> 9:00 AM - 4:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> College Grounds</p>
+                        <p class="event-description">Meet potential employers and explore career opportunities.</p>
+                        <a href="#" class="btn btn-outline">More Details</a>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">30</span>
+                        <span class="month">MAR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3>Sports Day</h3>
+                        <p class="event-time"><i class="far fa-clock"></i> 8:00 AM - 5:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Sports Field</p>
+                        <p class="event-description">Inter-department competitions and awards ceremony.</p>
+                        <a href="#" class="btn btn-outline">More Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Categories -->
+    <section class="event-categories">
+        <div class="container">
+            <h2 class="section-title">Event Categories</h2>
+            <p class="section-subtitle">Browse events by category</p>
+            
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Academic</h3>
+                    <p>Lectures, exams, and academic events</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Career</h3>
+                    <p>Job fairs and career development</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <i class="fas fa-futbol"></i>
+                    <h3>Sports</h3>
+                    <p>Athletic competitions and games</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <i class="fas fa-music"></i>
+                    <h3>Cultural</h3>
+                    <p>Music, arts, and cultural events</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Social</h3>
+                    <p>Student gatherings and socials</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <i class="fas fa-calendar"></i>
+                    <h3>All Events</h3>
+                    <p>View complete events calendar</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2>Have an Event to Share?</h2>
+            <p>Submit your event to be included in our college calendar</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary">Submit Event</a>
+                <a href="contact.html" class="btn btn-secondary">Contact Events Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/calendar.js"></script>
+</body>
+</html>
